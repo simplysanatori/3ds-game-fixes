@@ -3357,18 +3357,18 @@
       ],
       "author": "simplysanatori, Darkshade",
       "author_url": "https://github.com/simplysanatori",
-      "updated": "2026-11-25",
+      "updated": "2026-12-01",
       "source": {
         "type": "gdrive",
-        "file_id": "1KERAfxSCQF2bgF0iX5WJS9HM8LXIYO4P"
+        "file_id": "1EFJN_hQV0bWcXamYqVeNnCJTT9VOYZa6"
       },
-      "size": 2900667579,
-      "sha256": "40b559554880eb3257763aba77483b6cb8579f39c903c0dcd622367bb689b032",
+      "size": 2869333372,
+      "sha256": "7888f497b9427322a509fa7bf5b55142c65a60e3c423be4cbf6809962a3ac400",
       "format": "zip",
       "layout": "single",
       "folder": "Kid Icarus Uprising Weapons HD",
       "licence": "Free for emulators; credit the author",
-      "notes": "The whole game's textures upscaled 4x: decompressed with DXTDecompressor, then upscaled with the 4x-AnimeSharp model by Kim2091; stages and weapons with the 4x-UltraSharp model by Kim2091. Boss name cards and other text redrawn in Barlow Condensed and C059. Food, item and gallery pictures replaced with official artwork, most of them in the game's own colours. Stage grain removed, clouds and skies softened. Characters' eyes in the game's own colours. Enemy direction marks repaired. Version 1.4.2. Made on the European version; works on the USA version too, where 20 text pictures stay original. Contributors: Darkshade.",
+      "notes": "The whole game's textures upscaled 4x: decompressed with DXTDecompressor, then upscaled with the 4x-AnimeSharp model by Kim2091; stages and weapons with the 4x-UltraSharp model by Kim2091. Boss name cards and other text redrawn in Barlow Condensed and C059. Food, item and gallery pictures replaced with official artwork, most of them in the game's own colours. Stage grain removed, clouds and skies softened. Characters' eyes in the game's own colours. Enemy direction marks repaired. Light boxes around shots and dark edges on icons repaired. Version 1.4.3. Made on the European version; works on the USA version too, where 20 text pictures stay original. Contributors: Darkshade.",
       "verified": true,
       "recommended": true
     }

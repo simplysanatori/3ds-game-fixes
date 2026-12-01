@@ -2,7 +2,7 @@
 
 An HD texture pack for Kid Icarus: Uprising. The whole game's textures at 4x.
 
-Version 1.4.2, by [simplysanatori](https://github.com/simplysanatori) and Darkshade.
+Version 1.4.3, by [simplysanatori](https://github.com/simplysanatori) and Darkshade.
 
 ![Off, on](images/kid-icarus-uprising-hd/town.jpg)
 
