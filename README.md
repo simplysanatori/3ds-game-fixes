@@ -1,8 +1,8 @@
 # 3DS Game Fixes
 
-Patches and cheats that fix graphics bugs and add tweaks to 3DS games. They work in Azahar, Citra, Zakuro and on a real 3DS with Luma3DS.
+A repository of mods, HD texture packs and cheats for 3DS games, plus fixes I make for specific games along the way. [Azahar VR](https://github.com/simplysanatori/AzaharVR) downloads its mods and packs from here.
 
-It also has HD texture packs.
+The patches and cheats work in Azahar, Citra, Zakuro and on a real 3DS with Luma3DS.
 
 ## Games
 
