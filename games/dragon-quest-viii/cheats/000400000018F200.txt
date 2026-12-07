@@ -1,0 +1,4 @@
+[60 FPS (Always On) v1.0]
+*60 FPS from the start, without pressing L + R. For the game as released (1.0).
+082A6FDA 003C0000
+D2000000 00000000

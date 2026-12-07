@@ -6,6 +6,7 @@ The patches and cheats work in Azahar, Citra, Zakuro and on a real 3DS with Luma
 
 ## Games
 
+- [Dragon Quest VIII (USA, Europe)](games/dragon-quest-viii/): 60 FPS from the start, without pressing L + R
 - [Stella Glow (USA)](games/stella-glow-usa/): removes the doubling effect around characters at internal resolutions above 1x
 
 ## Texture packs
