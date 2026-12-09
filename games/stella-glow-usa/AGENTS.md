@@ -72,7 +72,3 @@ A separate Zakuro change keeps the glow and renders it correctly when upscaled. 
 - Cheat writes to code go through `write32_privileged`. With a recompiled library loaded, Zakuro calls `library.check()` and runs the changed functions in the interpreter, which is slower.
 - The cheat could ship as a built-in Zakuro enhancement. That means an entry in `crates/zakuro-core/src/enhancements.txt` under `= 0004000000173700 Stella Glow (USA)` with build `rev0`. It would need a PR upstream. Turning an enhancement off restores the overwritten words.
 - 3dsrecomp also supports `RECOMP_OVERRIDE` C functions (`docs/overrides.md`). An override is not needed here, because the IPS is compiled in.
-
-## How this was made
-
-I started this project and used AI (Claude) to speed up development. I write, review and fix code by hand all the way through, keep the AI's work checked and reined in, and aim to keep the patch as lightweight as possible. I test it in Azahar and Zakuro on my own PC.

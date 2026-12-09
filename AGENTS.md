@@ -38,7 +38,3 @@ docs/images/<page>/             screenshots for the docs pages
 - [Zakuro](https://github.com/fearkov/zakuro) headless harness (`crates/zakuro-core/examples/boot.rs`): scripted input, save states, screen dumps and GPU trace logs.
 - Capstone, for disassembling the decompressed `.code`.
 - Azahar's Ctrl+P screenshots, for before/after images.
-
-## How this was made
-
-I started this project and used AI (Claude) to speed up development. I write, review and fix code by hand all the way through, keep the AI's work checked and reined in, and aim to keep the patches as lightweight as possible. I test them in Azahar and Zakuro on my own PC.

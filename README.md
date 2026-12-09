@@ -2,7 +2,13 @@
 
 A repository of mods, HD texture packs and cheats for 3DS games, plus fixes I make for specific games along the way. [Azahar VR](https://github.com/simplysanatori/AzaharVR) downloads its mods and packs from here.
 
+The sister repository of [DS and GBA Game Fixes](https://github.com/simplysanatori/ds-gba-game-fixes), [GameCube and Wii Game Fixes](https://github.com/simplysanatori/gc-wii-game-fixes) and [PlayStation Game Fixes](https://github.com/simplysanatori/ps-game-fixes).
+
 The patches and cheats work in Azahar, Citra, Zakuro and on a real 3DS with Luma3DS.
+
+## Why this exists
+
+Good patches, fixes and texture packs keep getting lost. Forums go down, like Citra's, links die, and what's left is buried in Reddit threads from five to ten years ago. I got tired of hunting for them, so I keep them here in one place, each linked to whoever made it.
 
 ## Games
 
@@ -24,6 +30,7 @@ The patches and cheats work in Azahar, Citra, Zakuro and on a real 3DS with Luma
 - Most fixes come as a patch file (`code.ips`) and as a cheat code.
 - The patch changes the game's code when it starts. The cheat does the same change from the cheat menu.
 - Each fix is made for one region and version of the game. It does nothing on a different version.
+- I test each fix in Azahar and Zakuro on my own PC.
 
 ## Requirements
 
@@ -68,7 +75,3 @@ https://ko-fi.com/sana748653
 ## Licence
 
 MIT
-
-## How this was made
-
-I started this project and used AI (Claude) to speed up development. I write, review and fix code by hand all the way through, keep the AI's work checked and reined in, and aim to keep the patches as lightweight as possible. I test them in Azahar and Zakuro on my own PC.
