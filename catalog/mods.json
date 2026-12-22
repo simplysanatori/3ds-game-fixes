@@ -11399,7 +11399,7 @@
           "c705711154b1c514d7a0b5d133fabff42834110b198bd4cf86397d0d1c1597e9"
         ]
       },
-      "notes": "Runs the game at 60 FPS. USA. Conflicts with other code patches."
+      "notes": "Runs the game at 60 FPS. USA. Conflicts with other code patches. Wider Culling and No Cutscene Bars can't be used with it."
     },
     {
       "id": "rf-sm3dl-60fps-eur-jpn",
@@ -11442,7 +11442,7 @@
           "885dcaed5994076732b1f99e452a6f06493c23464ae0509ebbf44b8c6fd614a7"
         ]
       },
-      "notes": "Runs the game at 60 FPS. Europe and Japan. Conflicts with other code patches."
+      "notes": "Runs the game at 60 FPS. Europe and Japan. Conflicts with other code patches. Wider Culling and No Cutscene Bars can't be used with it."
     },
     {
       "id": "rf-sm3dl-60fps-kor-twn",
