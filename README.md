@@ -73,6 +73,7 @@ https://ko-fi.com/sana748653
 ## Credits
 
 - [Zakuro](https://github.com/fearkov/zakuro): the 3DS emulator used to trace and test fixes
+- [Azahar RF](https://github.com/rfandango/azahar-rf) by rfandango: the 60 FPS, 30 FPS, free camera and high detail mods in the catalogue, downloaded from there
 
 ## Licence
 
