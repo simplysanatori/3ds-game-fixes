@@ -8859,6 +8859,49 @@
       "notes": "Gives every tameable monster a 25% tame rate by replacing the monster parameter file. It could clash with other mods that edit monster data, and the page names no region, so the USA version is listed."
     },
     {
+      "id": "dq11-english-translation",
+      "name": "English Translation",
+      "title": "Dragon Quest XI: Echoes of an Elusive Age (Japan)",
+      "title_ids": [
+        "0004000000199200"
+      ],
+      "author": "World Tree Translation",
+      "author_url": "https://github.com/World-Tree-Translation",
+      "licence": "Not stated",
+      "homepage": "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation",
+      "verified": false,
+      "requires": "layerpatches",
+      "version": "v1",
+      "updated": "2026-12-15",
+      "size": 4681419,
+      "source": {
+        "type": "github_release",
+        "repo": "World-Tree-Translation/DragonQuestXI3DSTranslation",
+        "tag": "latest",
+        "asset_pattern": "dqxi-en-*.zip"
+      },
+      "version_chip": {
+        "label": "1.0",
+        "tip": "For the game as released (1.0), without an update.",
+        "code_crc32": [
+          "29accccc"
+        ]
+      },
+      "install": {
+        "rules": [
+          {
+            "from": "code.bps",
+            "to": "code.bps"
+          },
+          {
+            "from": "romfs/",
+            "to": "romfs/"
+          }
+        ]
+      },
+      "notes": "The whole game in English, from the official Switch script where the two games match and translated by people for the rest. For the Japanese version without the update. It replaces the game's code, so it clashes with other code patches."
+    },
+    {
       "id": "layton-miracle-mask-turkish",
       "name": "Turkish Patch",
       "title": "Professor Layton and the Miracle Mask",
