@@ -13,6 +13,7 @@ Good patches, fixes and texture packs keep getting lost. Forums go down, like Ci
 ## Games
 
 - [Dragon Quest VIII (USA, Europe)](games/dragon-quest-viii/): 60 FPS from the start, without pressing L + R
+- [Dragon Quest XI (Japan)](games/dragon-quest-xi-japan/): wider camera, no outlines, widescreen, EXP and gold multipliers, HP, MP and gold that never decrease, experimental 60 FPS
 - [Stella Glow (USA)](games/stella-glow-usa/): removes the doubling effect around characters at internal resolutions above 1x
 
 ## Texture packs
