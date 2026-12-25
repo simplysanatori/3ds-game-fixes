@@ -3393,7 +3393,8 @@
       "folder": "Yggdrasil HD",
       "licence": "Free to share; credit the author",
       "notes": "The interface, item pictures and text at 4x, 1,613 textures. The item pictures are the drawings from Dragon Quest XI S on PC, fitted to the 3DS textures. Text, buttons and frames redrawn instead of AI upscaled. Characters, monsters and places keep the 3DS textures. Made for World Tree Translation's English patch, v1 and v1.1. Version 0.1.0.",
-      "verified": true
+      "verified": true,
+      "recommended": true
     }
   ]
 }
