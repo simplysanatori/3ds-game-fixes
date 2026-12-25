@@ -46,18 +46,18 @@ The main loop starts at `0x00101FE0`. Each pass runs the game's update with `s16
 - `0x00102394`: the second of the two 1/60 updates, to `nop`
 - the wait, `0x61A7`, becomes `0x208D`
 
-Films and battles have to stay at 30. Every layout animation moves by a fixed amount each pass (`0x0053FFD4`), and battles wait for those, so at 60 a battle runs about twice as fast. The routine at `0x00724280` to `0x00724364` picks the game's own values when either of these is true:
+Films and battles have to stay at 30. Every layout animation moves by a fixed amount each pass (`0x0053FFD4`), and battles wait for those, so at 60 a battle runs about twice as fast. The routine at `0x00724258` to `0x007242AC` and `0x00724FD0` to `0x00724FFF` picks the game's own values when either of these is true:
 
 - a film is open: the word at `[0x007BE2E0] + 0xC` isn't 0
 - the game is in a battle: the byte at `[[0x007BE300] + 8] + 0x3C` is 1 (0 is walking around, 2 is a scene)
 
 Checked against 30 FPS over 15 seconds: 126 timers in seconds move the same amount. Six run at double rate: `0x340DFF70`, `0x340E0E1C` and four frame counters at `0x335FB1F4` and `0x335FBE3C`. Walking for 1.5 seconds covers 6.94 m in both.
 
-Free space for more code is `0x00724040` to `0x007243BF`. The translation uses `0x007243C0` to `0x00724FBC`.
+It's in two pieces: the translation's v1.1 uses `0x007242C0` to `0x00724FCF` (v1 started at `0x007243C0`), so 60 FPS v0.3 and older overwrite its code.
 
 ## Battle Speed
 
-Sets the wait at `0x00104ECC`, and the one in the 60 FPS routine at `0x00724360`, from `0x61A7` to `0x208D` while the battle byte is 1, and back after.
+Sets the wait at `0x00104ECC`, and the one in the 60 FPS routine at `0x00724FE8`, from `0x61A7` to `0x208D` while the battle byte is 1, and back after.
 
 ## Speed, text and items
 
