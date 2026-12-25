@@ -22,7 +22,7 @@ The outline is a second, larger model part (`*_MS_Outline`). `0x0057C230` sets i
 
 ## Widescreen
 
-The camera's aspect is 5:3 (`3FD55555`) at `0x002ADFA0`, `0x002AF864` and `0x006644DC`: 16:9 is `3FE38E39`, 21:9 is `40155555`. The game copies it to the camera when it makes one, so a save state from before keeps 5:3.
+The camera's aspect is 5:3 (`3FD55555`) at `0x002ADFA0`, `0x002AF864` and `0x006644DC`: 16:9 is `3FE38E39`, 19.5:9 is `400AAAAB`, 21:9 is `40155555`. The game copies it to the camera when it makes one, so a save state from before keeps 5:3.
 
 The picture is still 400x240. The emulator has to stretch the top screen to the same shape.
 
@@ -32,7 +32,11 @@ The rest of each cheat keeps 2D in its normal shape once the picture is stretche
 - `0x0057CFF8`, in the function that turns a world position into a screen position (`0x0057CEF8`): x is moved k times as far from the centre on the top screen (`r3` = 0). Marks and balloons stay on their characters.
 - `0x00538A60`, the end of the pane constructor: pictures and frames that fill the top screen get k times the width, so no gap shows at the sides. They are picked by size (400 or more by 236 or more, 400x160, and tiles of 200x240 and 200x120) and by name for the 16 trim pieces around a parchment page. In the 723 layouts of the English files it changes 35 top screen layouts and none for the bottom screen. The title logo is left out (512 wide, x = 2).
 
-The recorded films don't go through any of this.
+## Films in widescreen
+
+`0x001DB87C` sets the rectangle a recorded film is drawn in. Each widescreen code makes it narrower by `k`, so the film keeps 5:3 with black bars at the sides.
+
+19.5:9 is the same set of codes with `400AAAAB` as the aspect.
 
 ## 60 FPS
 
@@ -40,9 +44,27 @@ The main loop starts at `0x00101FE0`. Each pass runs the game's update with `s16
 
 - `0x00102050` and `0x001021B4`: pass `s17` instead of `s16` (`EEB00A48` to `EEB00A68`)
 - `0x00102394`: the second of the two 1/60 updates, to `nop`
-- `0x00104ECC`: the wait, `000061A7` to `0000208D`
+- the wait, `0x61A7`, becomes `0x208D`
+
+Films and battles have to stay at 30. Every layout animation moves by a fixed amount each pass (`0x0053FFD4`), and battles wait for those, so at 60 a battle runs about twice as fast. The routine at `0x00724280` to `0x00724364` picks the game's own values when either of these is true:
+
+- a film is open: the word at `[0x007BE2E0] + 0xC` isn't 0
+- the game is in a battle: the byte at `[[0x007BE300] + 8] + 0x3C` is 1 (0 is walking around, 2 is a scene)
 
 Checked against 30 FPS over 15 seconds: 126 timers in seconds move the same amount. Six run at double rate: `0x340DFF70`, `0x340E0E1C` and four frame counters at `0x335FB1F4` and `0x335FBE3C`. Walking for 1.5 seconds covers 6.94 m in both.
+
+Free space for more code is `0x00724040` to `0x007243BF`. The translation uses `0x007243C0` to `0x00724FBC`.
+
+## Battle Speed
+
+Sets the wait at `0x00104ECC`, and the one in the 60 FPS routine at `0x00724360`, from `0x61A7` to `0x208D` while the battle byte is 1, and back after.
+
+## Speed, text and items
+
+- Move Speed: the float at `0x007A724C` is multiplied by 7 m/s for running (`0x00634C3C`) and 1.75 m/s for walking (`0x00634D74`). Mounts use it too.
+- Instant Text: `0x00615074` reads the text speed (`E5D02418`), and becomes `mov r2, #1`.
+- Items Never Run Out: using an item rolls the chance that it's used up (`+0x45` of its record). `0x00611B30` is the bag's and `0x00190430` a person's own, and both read 0 now. Selling and giving go through other code.
+- All Recipe Books: 105 halfwords at `0x0082B470`, items `0x0A19` to `0x0A81`. `FFFF` is an empty place.
 
 ## EXP and Gold
 
@@ -95,3 +117,21 @@ That alone freezes 3D battles. Weapon moves are in `3d/motion/<model>_<kind>.pac
 `0x0063675C` builds the name of the pack from the model's row (`r4`) and the kind (`r2`, 0 is `hnd`). `0x006367E8` calls a routine at `0x007241E0` to `0x00724220` that makes the kind 0 when the person has no pack for it. The last four words are the kinds each of the eight people has, one bit per kind, for the model rows 18 to 25: `pc001_001`, `pc001_002`, `pc003_001`, `pc002_001`, `pc001_004`, `pc006_001`, `pc002_002`, `pc001_003`.
 
 The first battle normally shows the 2D side. To test in 3D I wrote 1 into the display mode it picks (`0x0019F408`, `0x0019FB4C`, `0x0019FB8C`, `0x0019FB98`, `0x0019FBB4`, `0x001A3580`, `0x001A35A4`, with `nop` at `0x0019F420`, `0x0019FB58`, `0x0019FBD8`).
+
+## Not tested
+
+- Later battles, cutscenes (apart from the opening) and the rest of the world, with any of these
+- The casino, forge and Draconian Quest screens with the widescreen cheats
+- Monsters with No Outlines
+- The game in Japanese. The code these cheats change is the same.
+- Any of these in a real headset
+- Other emulators and a real 3DS
+- Gold Never Decreases in a shop, MP Never Decreases with a spell, and Max Skill Points on the skill screen. I ran the game's own functions for these with the codes on, and the numbers were right.
+- 2D Mode: No Random Battles and Forge: Focus Never Drops. I only read the code they change.
+- Max EXP, HP Never Decreases and Max Skill Points on anyone but the hero
+- Handing in mini medals with Max Mini Medals on, and spending tokens with Max Casino Tokens on
+- Everyone Can Equip Everything on the equipment screen, and on anyone but the hero. I put the weapons in the hero's hands myself: all eight kinds the hero can't normally use got through a 3D battle.
+- Monsters Always Drop Items on anything but slimes
+- 60 FPS: the game runs at normal speed and I walk the same distance in the same time, but menu and window animations outside battles run faster, and a few of the game's frame counters run twice as fast. Something later on may be too quick.
+- All Recipe Books at the forge. I only checked that all 105 are in the save.
+- Move Speed in 2D mode
