@@ -3371,6 +3371,29 @@
       "notes": "The whole game's textures upscaled 4x: decompressed with DXTDecompressor, then upscaled with the 4x-AnimeSharp model by Kim2091; stages and weapons with the 4x-UltraSharp model by Kim2091. Boss name cards and other text redrawn in Barlow Condensed and C059. Food, item and gallery pictures replaced with official artwork, most of them in the game's own colours. Stage grain removed, clouds and skies softened. Characters' eyes in the game's own colours. Enemy direction marks repaired. Light boxes around shots and dark edges on icons repaired. Version 1.4.3. Made on the European version; works on the USA version too, where 20 text pictures stay original. Contributors: Darkshade.",
       "verified": true,
       "recommended": true
+    },
+    {
+      "id": "dqxi-yggdrasil-hd",
+      "name": "Yggdrasil HD",
+      "title": "Dragon Quest XI",
+      "title_ids": [
+        "0004000000199200"
+      ],
+      "author": "simplysanatori",
+      "author_url": "https://github.com/simplysanatori",
+      "updated": "2026-12-25",
+      "source": {
+        "type": "gdrive",
+        "file_id": "1V4DbfiVra09AEaC8LZ03ElY0ykHL2D1z"
+      },
+      "size": 93278243,
+      "sha256": "3123ab8dc38a34e73bda80c741a2d3b55d2bbf19755a9eee87b8b99e709e1ffe",
+      "format": "zip",
+      "layout": "single",
+      "folder": "Yggdrasil HD",
+      "licence": "Free to share; credit the author",
+      "notes": "The interface, item pictures and text at 4x, 1,613 textures. The item pictures are the drawings from Dragon Quest XI S on PC, fitted to the 3DS textures. Text, buttons and frames redrawn instead of AI upscaled. Characters, monsters and places keep the 3DS textures. Made for World Tree Translation's English patch, v1 and v1.1. Version 0.1.0.",
+      "verified": true
     }
   ]
 }

@@ -20,6 +20,7 @@ Good patches, fixes and texture packs keep getting lost. Forums go down, like Ci
 
 - [Stella Glow HD](docs/stella-glow-hd.md): every texture 4x, with the UI, logos and text redrawn by hand
 - [Kid Icarus: Uprising HD](docs/kid-icarus-uprising-hd.md): the whole game's textures 4x, with text redrawn and official artwork
+- [Yggdrasil HD](docs/dragon-quest-xi-hd.md) for Dragon Quest XI: the interface, items and text 4x, with item drawings from the PC version
 
 ## Angel's Aim
 
