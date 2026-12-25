@@ -28,7 +28,7 @@ Not in it: Pit's body. HUD text is upscaled, not redrawn.
 
 **Azahar:**
 
-1. Get [the zip](https://drive.google.com/file/d/1KERAfxSCQF2bgF0iX5WJS9HM8LXIYO4P/view).
+1. Get [the zip](https://drive.google.com/file/d/1EFJN_hQV0bWcXamYqVeNnCJTT9VOYZa6/view).
 2. Copy what's inside its folder into `load/textures/0004000000030200/` (European) or `load/textures/0004000000030100/` (USA).
 3. Turn on **Use custom textures**.
 
