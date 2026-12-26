@@ -10,6 +10,10 @@ Get the mod from their page. It isn't in this repo.
 
 The story text is the official English script from Dragon Quest XI S. I compared all 5,554 cutscene lines with S. About 99 in 100 have the same words. Most of the rest are in Tickington, where the 3DS version has its own StreetPass story.
 
+## Voices
+
+The films have no voices on the 3DS. [Yggdrasil Dub](https://github.com/simplysanatori/yggdrasil-hd-converter#yggdrasil-dub) adds the English or Japanese ones from your own PC copy of Dragon Quest XI S.
+
 ## Cheats
 
 ### View
